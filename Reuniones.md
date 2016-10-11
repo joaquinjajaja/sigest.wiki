@@ -48,3 +48,25 @@ Joaquin: "La empresa de desarrollo de software seguira el proceso unificado de d
 Adrian: "Hacer frente de forma realista con los recursos economicos a proyectos"
 Miguel: "Creacion y Dimensionamiento de una empresa de desarrollo de software "
 Pedro:" Busqueda de recursos economicos para que la empresa sea sostenible en el tiempo" 
+
+11-Octubre-2016
+------------------------
+
+Reunidos los componentes del grupo Sigest en la ALU para abordar la tercera reunión donde se discutirán evaluaran las actividades previstas para hoy y se revisaran los trabajos a realizar para la proxima reunión. 
+
+Actividades de la Reunion:
+
+Instalación de Visual Paradigm.
+Desarrollo de Google Sites.
+Revisión y Adaptación de Google Docs
+Creación, configuración y primeros contenidos de la Wiki en GitHub.
+Redaccción de Documento de la reunión incluidas la asignacion de tareas.
+
+Actividades para la próxima Reunión:
+
+Entregables Teoria, Practica y Proyecto
+
+Adrian: Diseño y Desarrollo Google Sites"
+Miguel: "Documentación de Requisitos y Casos de Uso"
+Joaquin: "Realización de Requisitos y Casos de Uso"
+Pedro: "Revisión y Documentacion de Estandares"
