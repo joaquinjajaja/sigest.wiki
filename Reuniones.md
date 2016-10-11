@@ -1,1 +1,50 @@
-Welcome to the sigest wiki!
+27-Septiembre-2016
+--------------------
+Reunidos los miembros del grupo SIGEST:
+
+Miguel Alvaro Díaz Crespo      miguelal...@gmail.com
+
+Joaquín Chaparro Díaz            joakj...@gmail.com
+
+Adrian Nikolaev Ivanov            adrian1...@gmail.com
+
+Pedro Torres Cano                   ptorresc...@gmail.com
+
+Se ha procedido ha crear todas las herramientas necesarias hasta el momento para la realización de la Practica de ISO 2.
+
+Google Sites: https://sites.google.com/site/sigestiso2/
+Google Groups: https://groups.google.com/forum/#!forum/sigest_iso2
+Google Calendar: https://calendar.google.com/calendar/render?cid=bmFwaGdqb25xanFkZzh1MG1qOGtpMXNhY29AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&invEmailKey=ptorrescano.iso2@gmail.com:a6c7baae03fd519fad68eae667f1b3b998f52a58#main_7%7Cmonth
+Google Docs(Word): https://docs.google.com/document/d/1o8c4WKopIkZsT1zFweQkfOsV7QP8R1cb1Om2z_wA-aM/edit?ts=57eab276
+Google DOcs(Excel): https://docs.google.com/spreadsheets/d/1Dx1ns4QTyJRZKnlQtQ8iYtd3wJwphF8hcbs_1fPKRbU/edit?ts=57eab36b#gid=0
+
+Hemos establecido un horario semanal para avanzar en el proyecto con fecha Martes de 18:30 a 20:00, en caso de que se necesite quedar más tiempo se informará convenientemente por este medio. 
+
+Todas las reuniones en las que se toquen puntos relacionados con la evolución del proyecto o corrección de este se incluirán en entradas de esta herramienta.
+
+Para consultas puntuales también se ha creado un grupo en la aplicación WhatsApp con los números personales de los integrantes del grupo.
+
+
+
+4-Octubre-2016
+------------------------
+Reunidos los componentes del grupo Sigest en la Biblioteca Universitaria para abordar la segunda reunión donde se discutirán las actividades previstas para hoy y se revisaran los trabajos a realizar para la proxima reunión. Cabe destacar que durante el transcurso de la reunión hay problemas con la conexión de red.
+
+Actividades de la Reunión:
+
+Creacion de carpeta compartida para documentos en DropBox.
+Fijar entorno de desarrollo común(Eclipse, JAVA, Maven)
+Prueba de funcionamiento de Maven.
+Plug in de Maven en Eclipse.
+Modificación de Calendar para la repeticiones de reuniones semanalmente.
+Creación de cuentas en la plataforma GitHub.
+Reorganizacion de tabla Excel de Actividades
+
+Actividades para la próxima Reunión
+
+Entregables Teoria
+
+Joaquin: "La empresa de desarrollo de software seguira el proceso unificado de desarrollo"
+Adrian: "Hacer frente de forma realista con los recursos economicos a proyectos"
+Miguel: "Creacion y Dimensionamiento de una empresa de desarrollo de software "
+Pedro:" Busqueda de recursos economicos para que la empresa sea sostenible en el tiempo" 
