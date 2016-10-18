@@ -70,3 +70,22 @@ Adrian: Diseño y Desarrollo Google Sites"
 Miguel: "Documentación de Requisitos y Casos de Uso"
 Joaquin: "Realización de Requisitos y Casos de Uso"
 Pedro: "Revisión y Documentacion de Estandares"
+
+
+18-Octubre-2016
+------------------------------------
+
+Ciudad Real a 18/10/2016
+
+Reunidos los componentes del grupo Sigest en la A.L.U. para revisar los puntos del dia y aprobar el acta de la reunión anterior.
+
+1. Revisión de actividades semanales para cada componente del grupo Sigest de la reunión anterior.
+2. Analisis de Requisitos del proyecto de la asignatura.
+3. Imputacion de horas en cada hito del proyecto de la asignatura.
+4. Asignación de actividades para la siguiente semana.
+
+En relación a la forma en la que se publicaban las actas de las reuniones de cada semana, hemos cambiado la forma de publicar el contenido de cada acta de reunión.
+Ahora se convocan las reuniones  mediante Google Groups, se redactan las actas en Docs(Word) y se envia al correo electronico de cada miembro del grupo en enlace al acta de la reunión.
+
+ACTA
+https://docs.google.com/document/d/1vN5Ek1I9Qiz0k1E5ecyWGU6dxfoZZYUjaBt9lYZiiaw/edit
