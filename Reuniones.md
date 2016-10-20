@@ -105,3 +105,6 @@ En la anterior reunion hicimos un primera aproximacion de la planificacion de la
 Planificacion Horas 1ª Aprox- https://docs.google.com/spreadsheets/d/18JDMIjjCDBRBTvVo6a7Zjnj6beVO_M_ZxoViH81cUJc/edit?usp=sharing
 
 ACTA https://docs.google.com/document/d/1NBxl3pdCCjrdQvj6EOKekIog5rwbnNDiMmanbW4eE3U/edit?usp=sharing
+
+Al pasarnos de la fecha estimada para el final del proyecto, hemos solapado recursos para poder llegar a tiempo y suponer el menor coste posible:
+https://docs.google.com/spreadsheets/d/1Q5fGSUvYgaJtPvX2lqCHJMcl3-gM4wYxYaJGNSKTONQ/edit#gid=0
