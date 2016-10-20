@@ -89,3 +89,19 @@ Ahora se convocan las reuniones  mediante Google Groups, se redactan las actas e
 
 ACTA
 https://docs.google.com/document/d/1vN5Ek1I9Qiz0k1E5ecyWGU6dxfoZZYUjaBt9lYZiiaw/edit
+
+20-Octubre-2016
+-------------------------------------------
+Ciudad Real a 20/10/2016
+
+Reunidos los componentes del grupo Sigest en la Biblioteca para establecer la planificacion del proyecto.
+
+1. Revision planificacion de la reunion anterior.
+2. Elaboracion de una nueva planificacion de horas.
+3. Revision para la proxima reunion de la planificacion.
+
+En la anterior reunion hicimos un primera aproximacion de la planificacion de las horas del proyecto. Despues de resolver dudas nos hemos dado cuenta que no son las correctas y hemos procedido a realizar una nueva aproximacion teniendo en cuenta los datos mas o menos reales de nuestro proyecto.
+
+Planificacion Horas 1ª Aprox- https://docs.google.com/spreadsheets/d/18JDMIjjCDBRBTvVo6a7Zjnj6beVO_M_ZxoViH81cUJc/edit?usp=sharing
+
+ACTA https://docs.google.com/document/d/1NBxl3pdCCjrdQvj6EOKekIog5rwbnNDiMmanbW4eE3U/edit?usp=sharing
