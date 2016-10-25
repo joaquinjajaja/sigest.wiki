@@ -109,3 +109,14 @@ ACTA https://docs.google.com/document/d/1NBxl3pdCCjrdQvj6EOKekIog5rwbnNDiMmanbW4
 Al pasarnos de la fecha estimada para el final del proyecto, hemos solapado recursos para poder llegar a tiempo y suponer el menor coste posible.
 
 Planificacion Horas 2ª Aprox - https://docs.google.com/spreadsheets/d/1Q5fGSUvYgaJtPvX2lqCHJMcl3-gM4wYxYaJGNSKTONQ/edit#gid=0
+
+25-Octubre-2016
+--------------------------------
+
+Reunidos los componentes del grupo Sigest en la A.L.U. para revisar los puntos del dia y aprobar el acta de la reunión anterior.
+
+1. Investigación funcionamiento MAVEN
+2. Diagrama de Clases de CdU1
+3. Asignación de actividades para la siguiente semana.
+
+
