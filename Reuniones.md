@@ -119,4 +119,16 @@ Reunidos los componentes del grupo Sigest en la A.L.U. para revisar los puntos d
 2. Diagrama de Clases de CdU1
 3. Asignación de actividades para la siguiente semana.
 
+27-Octubre-2016
+---------------------------------
+
+Nos hemos reunido los miembros del grupo para realizar las siguientes actividades:
+
+1. Hemos revisado las clases creadas anteriormente.
+2. Resolver problemas con Maven pendientes de la sesión anterior y crear módulos.
+3. Realizar tutoría con Ismael para enseñarle parte del trabajo realizado y consultar dudas.
+
+Diagrama de clases - https://drive.google.com/open?id=0B4RDJ6DIHXbRTnhlQTBmWEdNY2c
+
+
 
