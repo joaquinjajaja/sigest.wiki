@@ -5,3 +5,6 @@ _2_. **Sancionar conductor**, asociado al requisito 2, el cual multará al infra
 _3_. **Pagar multa**, corresponde al requisito 3, con el cual se podrá pagar una multa a partir de los datos del infractor y restaurará  los puntos debidos.
 
 _4_. **Cambiar propietario**, asociado al requisito 4, cambiara el propietario de un vehículo.
+
+
+Diagrama de casos de usos: https://drive.google.com/open?id=0B4RDJ6DIHXbRbDV3Yk13cVViTFk
