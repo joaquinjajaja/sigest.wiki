@@ -5,3 +5,6 @@ _2_. Poder sancionar al conductor, para ello se generará una sanción relaciona
 _3_. Poder pagar una sanción, marcándose en la base de datos que ha sido pagada, y en su caso restar los puntos.
 
 _4_. Poder cambiar de propietario un vehículo.
+
+
+Diagrama de Requisitos: https://drive.google.com/open?id=0B4RDJ6DIHXbRbnp6MWk1S0M1Qk0
