@@ -135,11 +135,12 @@ Diagrama de clases 1ª Iteracion - https://drive.google.com/open?id=0B4RDJ6DIHXb
 
 Hemos realizado el 1er commit correspondiente a la Iteracion 1.
 
-Tambien hemos modificado la plaificacion ya que hemos visto que vamos a necesitar mas tiempo del revisto en un primer momento.
+Tambien hemos modificado la planificación ya que hemos visto que vamos a necesitar mas tiempo del previsto en un primer momento.
 
-Nueva Planificion - 
+Nueva Planificion - https://docs.google.com/spreadsheets/d/1Ie1VMUW8iCRb2W6fIzmR0yjv2AEImNDcbavOjtO21aI/edit?usp=sharing
 
-Diagrama de clases 2ª Iteracion - https://drive.google.com/open?id=0Bz4e1EaSVHFGenJoUUNsUEYxRjQ
+Diagrama de clases 2ª Iteracion - https://drive.google.com/open?id=0B76wMAzRUsQxOEQ5Qk4wdXRGS28
+
 
 
 
