@@ -128,7 +128,20 @@ Nos hemos reunido los miembros del grupo para realizar las siguientes actividade
 2. Resolver problemas con Maven pendientes de la sesión anterior y crear módulos.
 3. Realizar tutoría con Ismael para enseñarle parte del trabajo realizado y consultar dudas.
 
-Diagrama de clases - https://drive.google.com/open?id=0B4RDJ6DIHXbRTnhlQTBmWEdNY2c
+Diagrama de clases 1ª Iteracion - https://drive.google.com/open?id=0B4RDJ6DIHXbRTnhlQTBmWEdNY2c
+
+01-Noviembre-2016
+-------------------------------------
+
+Hemos realizado el 1er commit correspondiente a la Iteracion 1.
+
+Tambien hemos modificado la plaificacion ya que hemos visto que vamos a necesitar mas tiempo del revisto en un primer momento.
+
+Nueva Planificion - 
+
+Diagrama de clases 2ª Iteracion - https://drive.google.com/open?id=0Bz4e1EaSVHFGenJoUUNsUEYxRjQ
+
+
 
 
 
