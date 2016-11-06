@@ -53,10 +53,10 @@ Actividades para la próxima Reunión
 
 Entregables Teoria
 
-Joaquin: "La empresa de desarrollo de software seguira el proceso unificado de desarrollo"
-Adrian: "Hacer frente de forma realista con los recursos economicos a proyectos"
-Miguel: "Creacion y Dimensionamiento de una empresa de desarrollo de software "
-Pedro:" Busqueda de recursos economicos para que la empresa sea sostenible en el tiempo" 
+Joaquin: "La empresa de desarrollo de software seguira el proceso unificado de desarrollo"  
+Adrian: "Hacer frente de forma realista con los recursos economicos a proyectos"  
+Miguel: "Creacion y Dimensionamiento de una empresa de desarrollo de software"  
+Pedro: "Busqueda de recursos economicos para que la empresa sea sostenible en el tiempo"   
 
 11-Octubre-2016
 ------------------------
