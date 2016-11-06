@@ -12,13 +12,13 @@ Pedro Torres Cano                   ptorresc...@gmail.com
 
 Se ha procedido ha crear todas las herramientas necesarias hasta el momento para la realización de la Practica de ISO 2.
 
-Google Sites: 
+Google Sites:  
 https://sites.google.com/site/sigestiso2/   
 
-Google Groups: 
+Google Groups:  
 https://groups.google.com/forum/#!forum/sigest_iso2   
 
-Google Calendar: 
+Google Calendar:  
 https://calendar.google.com/calendar/render?cid=bmFwaGdqb25xanFkZzh1MG1qOGtpMXNhY29AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&invEmailKey=ptorrescano.iso2@gmail.com:a6c7baae03fd519fad68eae667f1b3b998f52a58#main_7%7Cmonth    
 
 Google Docs(Word): 
