@@ -75,10 +75,10 @@ Actividades para la próxima Reunión:
 
 Entregables Teoria, Practica y Proyecto
 
-Adrian: Diseño y Desarrollo Google Sites"
-Miguel: "Documentación de Requisitos y Casos de Uso"
-Joaquin: "Realización de Requisitos y Casos de Uso"
-Pedro: "Revisión y Documentacion de Estandares"
+Adrian: Diseño y Desarrollo Google Sites"  
+Miguel: "Documentación de Requisitos y Casos de Uso"  
+Joaquin: "Realización de Requisitos y Casos de Uso"  
+Pedro: "Revisión y Documentación de Estándares"  
 
 
 18-Octubre-2016
