@@ -18,10 +18,9 @@ Google Groups: https://groups.google.com/forum/#!forum/sigest_iso2
 
 Google Calendar: https://calendar.google.com/calendar/render?cid=bmFwaGdqb25xanFkZzh1MG1qOGtpMXNhY29AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&invEmailKey=ptorrescano.iso2@gmail.com:a6c7baae03fd519fad68eae667f1b3b998f52a58#main_7%7Cmonth    
 
-Google Docs(Word):https://docs.google.com/document/d/1o8c4WKopIkZsT1zFweQkfOsV7QP8R1cb1Om2z_wA-aM/edit?ts=57eab276   
+Google Docs(Word): https://docs.google.com/document/d/1o8c4WKopIkZsT1zFweQkfOsV7QP8R1cb1Om2z_wA-aM/edit?ts=57eab276   
 
-Google Docs(Excel):https://docs.google.com/spreadsheets/d/1Dx1ns4QTyJRZKnlQtQ8iYtd3wJwphF8hcbs_1fPKRbU/edit?ts=57eab36b#gid=0   
-
+Google Docs(Excel): https://docs.google.com/spreadsheets/d/1Dx1ns4QTyJRZKnlQtQ8iYtd3wJwphF8hcbs_1fPKRbU/edit?ts=57eab36b#gid=0   
 
 Hemos establecido un horario semanal para avanzar en el proyecto con fecha Martes de 18:30 a 20:00, en caso de que se necesite quedar más tiempo se informará convenientemente por este medio. 
 
