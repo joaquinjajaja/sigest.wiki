@@ -96,7 +96,7 @@ Reunidos los componentes del grupo Sigest en la A.L.U. para revisar los puntos d
 En relación a la forma en la que se publicaban las actas de las reuniones de cada semana, hemos cambiado la forma de publicar el contenido de cada acta de reunión.
 Ahora se convocan las reuniones  mediante Google Groups, se redactan las actas en Docs(Word) y se envia al correo electronico de cada miembro del grupo en enlace al acta de la reunión.
 
-ACTA
+**ACTA**
 https://docs.google.com/document/d/1vN5Ek1I9Qiz0k1E5ecyWGU6dxfoZZYUjaBt9lYZiiaw/edit
 
 20-Octubre-2016
@@ -111,13 +111,13 @@ Reunidos los componentes del grupo Sigest en la Biblioteca para establecer la pl
 
 En la anterior reunion hicimos un primera aproximacion de la planificacion de las horas del proyecto. Despues de resolver dudas nos hemos dado cuenta que no son las correctas y hemos procedido a realizar una nueva aproximacion teniendo en cuenta los datos mas o menos reales de nuestro proyecto.
 
-Planificacion Horas 1ª Aprox- https://docs.google.com/spreadsheets/d/18JDMIjjCDBRBTvVo6a7Zjnj6beVO_M_ZxoViH81cUJc/edit?usp=sharing
+**Planificacion Horas 1ª Aprox**- https://docs.google.com/spreadsheets/d/18JDMIjjCDBRBTvVo6a7Zjnj6beVO_M_ZxoViH81cUJc/edit?usp=sharing
 
-ACTA https://docs.google.com/document/d/1NBxl3pdCCjrdQvj6EOKekIog5rwbnNDiMmanbW4eE3U/edit?usp=sharing
+**ACTA** https://docs.google.com/document/d/1NBxl3pdCCjrdQvj6EOKekIog5rwbnNDiMmanbW4eE3U/edit?usp=sharing
 
 Al pasarnos de la fecha estimada para el final del proyecto, hemos solapado recursos para poder llegar a tiempo y suponer el menor coste posible.
 
-Planificacion Horas 2ª Aprox - https://docs.google.com/spreadsheets/d/1Q5fGSUvYgaJtPvX2lqCHJMcl3-gM4wYxYaJGNSKTONQ/edit#gid=0
+**Planificacion Horas 2ª Aprox** - https://docs.google.com/spreadsheets/d/1Q5fGSUvYgaJtPvX2lqCHJMcl3-gM4wYxYaJGNSKTONQ/edit#gid=0
 
 25-Octubre-2016
 --------------------------------
@@ -137,28 +137,32 @@ Nos hemos reunido los miembros del grupo para realizar las siguientes actividade
 2. Resolver problemas con Maven pendientes de la sesión anterior y crear módulos.
 3. Realizar tutoría con Ismael para enseñarle parte del trabajo realizado y consultar dudas.
 
-Diagrama de clases 1ª Iteracion -  
+**Diagrama de clases 1ª Iteracion**-  
 https://drive.google.com/open?id=0B4RDJ6DIHXbRTnhlQTBmWEdNY2c
 
 01-Noviembre-2016
 -------------------------------------
 
-Hemos realizado el 1er commit correspondiente a la Iteracion 1.
+Hemos realizado el **1er commit** correspondiente a la **Iteracion 1**.
 
 Tambien hemos modificado la planificación ya que hemos visto que vamos a necesitar mas tiempo del previsto en un primer momento.
 
-Nueva Planificion -  
+**Nueva Planificion** -  
 https://docs.google.com/spreadsheets/d/1Ie1VMUW8iCRb2W6fIzmR0yjv2AEImNDcbavOjtO21aI/edit?usp=sharing
 
-Diagrama de clases 2ª Iteracion -  
+**Diagrama de clases 2ª Iteracion** -  
 https://drive.google.com/open?id=0B76wMAzRUsQxOEQ5Qk4wdXRGS28
 
 08-Noviembre-2016
 -------------------------------------
 
-Hemos realizado el 2º commit correspondiente a la Iteración 2 en la rama development
-También hemos modificado el diagrama de clases correspondiente a la segunda iteración: https://drive.google.com/open?id=0B4RDJ6DIHXbRSFk2TUl1ZWhEc3c
- Hemos creado un documento anexo  con las dudas que nos han surgido al hacer el segundo commit:
+Hemos realizado el **2º commit** correspondiente a la **Iteración 2** en la rama development.
+
+También hemos **modificado** el **diagrama de clases** correspondiente a la **segunda iteración**: https://drive.google.com/open?id=0B4RDJ6DIHXbRSFk2TUl1ZWhEc3c
+
+**Diagrama de clases** correspondiente a la **tercera iteracion** (Tercer caso de uso) - https://drive.google.com/open?id=0B76wMAzRUsQxcEhFU2w4ZEZzMnM
+
+Hemos creado un documento anexo con las dudas que nos han surgido al hacer el segundo commit:
 
 
 
