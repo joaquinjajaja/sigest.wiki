@@ -12,19 +12,19 @@ Pedro Torres Cano                   ptorresc...@gmail.com
 
 Se ha procedido ha crear todas las herramientas necesarias hasta el momento para la realización de la Practica de ISO 2.
 
-Google Sites:  
+**Google Sites**:  
 https://sites.google.com/site/sigestiso2/   
 
-Google Groups:  
+**Google Groups**:  
 https://groups.google.com/forum/#!forum/sigest_iso2   
 
-Google Calendar:  
+**Google Calendar**:  
 https://calendar.google.com/calendar/render?cid=bmFwaGdqb25xanFkZzh1MG1qOGtpMXNhY29AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&invEmailKey=ptorrescano.iso2@gmail.com:a6c7baae03fd519fad68eae667f1b3b998f52a58#main_7%7Cmonth    
 
-Google Docs(Word): 
+**Google Docs(Word)**: 
 https://docs.google.com/document/d/1o8c4WKopIkZsT1zFweQkfOsV7QP8R1cb1Om2z_wA-aM/edit?ts=57eab276   
 
-Google Docs(Excel): 
+**Google Docs(Excel)**: 
 https://docs.google.com/spreadsheets/d/1Dx1ns4QTyJRZKnlQtQ8iYtd3wJwphF8hcbs_1fPKRbU/edit?ts=57eab36b#gid=0   
 
 Hemos establecido un horario semanal para avanzar en el proyecto con fecha Martes de 18:30 a 20:00, en caso de que se necesite quedar más tiempo se informará convenientemente por este medio. 
@@ -39,7 +39,7 @@ Para consultas puntuales también se ha creado un grupo en la aplicación WhatsA
 ------------------------
 Reunidos los componentes del grupo Sigest en la Biblioteca Universitaria para abordar la segunda reunión donde se discutirán las actividades previstas para hoy y se revisaran los trabajos a realizar para la proxima reunión. Cabe destacar que durante el transcurso de la reunión hay problemas con la conexión de red.
 
-Actividades de la Reunión:
+**Actividades de la Reunión**:
 
 Creacion de carpeta compartida para documentos en DropBox.
 Fijar entorno de desarrollo común(Eclipse, JAVA, Maven)
@@ -49,9 +49,9 @@ Modificación de Calendar para la repeticiones de reuniones semanalmente.
 Creación de cuentas en la plataforma GitHub.
 Reorganizacion de tabla Excel de Actividades
 
-Actividades para la próxima Reunión
+**Actividades para la próxima Reunión**
 
-Entregables Teoria
+**Entregables Teoria**
 
 Joaquin: "La empresa de desarrollo de software seguira el proceso unificado de desarrollo"  
 Adrian: "Hacer frente de forma realista con los recursos economicos a proyectos"  
@@ -63,7 +63,7 @@ Pedro: "Busqueda de recursos economicos para que la empresa sea sostenible en el
 
 Reunidos los componentes del grupo Sigest en la ALU para abordar la tercera reunión donde se discutirán evaluaran las actividades previstas para hoy y se revisaran los trabajos a realizar para la proxima reunión. 
 
-Actividades de la Reunion:
+**Actividades de la Reunion**:
 
 Instalación de Visual Paradigm.
 Desarrollo de Google Sites.
@@ -71,7 +71,7 @@ Revisión y Adaptación de Google Docs
 Creación, configuración y primeros contenidos de la Wiki en GitHub.
 Redaccción de Documento de la reunión incluidas la asignacion de tareas.
 
-Actividades para la próxima Reunión:
+**Actividades para la próxima Reunión**:
 
 Entregables Teoria, Practica y Proyecto
 
