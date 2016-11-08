@@ -153,6 +153,11 @@ https://docs.google.com/spreadsheets/d/1Ie1VMUW8iCRb2W6fIzmR0yjv2AEImNDcbavOjtO2
 Diagrama de clases 2ª Iteracion -  
 https://drive.google.com/open?id=0B76wMAzRUsQxOEQ5Qk4wdXRGS28
 
+08-Noviembre-2016
+-------------------------------------
+
+Hemos realizado el 2º commit correspondiente a la Iteración 2 en la rama development
+También hemos modificado el diagrama de clases correspondiente a la segunda iteración: https://drive.google.com/open?id=0B4RDJ6DIHXbRSFk2TUl1ZWhEc3c
 
 
 
