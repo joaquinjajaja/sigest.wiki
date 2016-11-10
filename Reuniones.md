@@ -162,7 +162,8 @@ También hemos **modificado** el **diagrama de clases** correspondiente a la **s
 
 **Diagrama de clases** correspondiente a la **tercera iteracion** (Tercer caso de uso) - https://drive.google.com/open?id=0B76wMAzRUsQxcEhFU2w4ZEZzMnM
 
-Hemos creado un documento anexo con las dudas que nos han surgido al hacer el segundo commit:
+Hemos creado un documento anexo con las dudas que nos han surgido al hacer el segundo commit:  
+https://docs.google.com/document/d/1hjthibAQt2GaKAyJod1HFg4BT4hPnavUFvE_lwK-ZRk/edit
 
 
 
