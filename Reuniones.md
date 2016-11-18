@@ -166,6 +166,21 @@ Hemos creado un documento anexo con las dudas que nos han surgido al hacer el se
 https://docs.google.com/document/d/1hjthibAQt2GaKAyJod1HFg4BT4hPnavUFvE_lwK-ZRk/edit
 
 
+18-Noviembre-2016
+-------------------------------------
+Reunidos los componentes del grupo Sigest en la A.L.U. para: 
+
+1. Creación de nueva cuenta en GITHUB
+     
+    https://github.com/adrian1311/sigest
+
+2. Configuración de nueva cuenta en GITHUB
+3. Configuración de Eclipse y repositorio GIT para enlazar con nueva cuenta GITHUB
+4. Redacción del documento explicativo de las razones que nos han llevado a trasladar el proyecto a una nueva cuenta en GITHUB
+5. Actualización de la nueva cuenta de GITHUB con la mejora del proyecto previamente subido a la antigua cuenta  
+6. Realizar el tercer commit del proyecto en la nueva cuenta GITHUB
+7. Creación de un ACTA para incluir todas las reuniones obviadas, no recogidas en documento apropiado.
+
 
 
 
